@@ -38,6 +38,9 @@ export default function Home() {
     <main className="min-h-screen flex items-center justify-center bg-gray-100 p-6">
       <form onSubmit={handleSubmit(onSubmit)} className="bg-white p-6 rounded-2xl shadow grid gap-3 md:grid-cols-2 w-full max-w-2xl">
         <div>
+          <h1>ahahha im here</h1>
+        </div>
+        <div>
           <input className="input" placeholder="ชื่อ" {...register("firstName")} />
           {errors.firstName && <p className="err">{errors.firstName.message}</p>}
         </div>
