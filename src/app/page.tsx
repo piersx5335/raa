@@ -41,8 +41,7 @@ export default function Home() {
           <h1>ahahha im here</h1>
         </div>
         <div>
-          <input className="input" placeholder="ชื่อ" {...register("firstName")} />
-          {errors.firstName && <p className="err">{errors.firstName.message}</p>}
+
         </div>
         <div>
           <input className="input" placeholder="นามสกุล" {...register("lastName")} />
